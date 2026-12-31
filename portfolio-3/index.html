@@ -1,0 +1,54 @@
+<!doctype html><html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Regeringsbeskedet | Portfolio 3</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1220px;padding:26px 4%;background:#f5f5ee;color:#153932;font:16px/1.48 system-ui}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #bccfc6;padding-bottom:15px}small,summary{font-weight:700;letter-spacing:.08em;font-size:12px}h1,h2,h3,p{margin:0 0 12px}h1,h2{font:normal clamp(31px,4vw,51px)/1.07 Georgia;letter-spacing:-.03em}h1{margin-top:28px}h2{font-size:29px}h3{font-size:16px}a{color:#086653;text-underline-offset:3px}main{display:grid;grid-template-columns:1.28fr 1fr;gap:28px;margin:26px 0}article,aside,details{border-radius:16px;padding:22px;background:white;border:1px solid #d5dfd9}article{padding:16px 19px}article+article{margin-top:21px;position:relative}article+article:before{content:'↓';position:absolute;top:-25px;left:49%;color:#53766c;font-size:18px}.choices{display:grid;grid-template-columns:1fr 1fr;gap:9px}button{background:white;border:1px solid #aac1b6;border-radius:10px;padding:11px 14px;cursor:pointer;font:600 14px/1.4 system-ui;color:inherit}button:hover,button:focus-visible,summary:focus-visible{outline:3px solid #db953b;outline-offset:2px}.choices button{text-align:left}.choices button[aria-pressed=true]{background:#12624f;color:white;border-color:#12624f}.choices button:before{content:'○ ';opacity:.8}.choices button[aria-pressed=true]:before{content:'✓ '}aside{align-self:start;position:sticky;top:15px;color:white;background:#123d35}aside small{color:#afdfc8}aside h2{margin-top:10px}aside a{color:#beefd5}aside p{font-size:15px}.note{background:#f6e8cd;color:#49380f;border-radius:10px;padding:15px;margin-top:18px}.note p:last-child{margin:0}.note small{color:#71541a}.ref{font-size:14px;display:block;margin:10px 0}.hint{max-width:850px;color:#425f57}summary{cursor:pointer}details{margin:16px 0}footer{font-size:13px;padding:15px 0}#compare{background:#e2eee8;padding:18px;border-radius:12px;margin:15px 0}#compare p{font-size:14px}.inline{display:none} @media(max-width:800px){main{display:block}aside{position:static;margin-top:20px}.inline:not(:empty){display:block;font-size:14px;padding-top:14px}.choices button{padding:10px;font-size:13px}body{padding:15px}article{padding:14px}header{font-size:13px}}@media print{aside{position:static;color:black;background:white}aside a,aside small{color:black}main{display:block}article,aside{break-inside:avoid}.row button{display:none}}
+</style>
+<header><small>PORTFOLIO 3　 /　 SVAP35</small><a href="#sources">Källor & metod ↓</a></header>
+<h1>Kan väljarna lita på nästa regeringsbesked?</h1>
+<p class="hint">Centerpartiet efter regeringsbildningen 2026 · En interaktiv fallstudie fram till 2030</p>
+<p>Välj ett alternativ i varje steg. Håll pekaren över en ruta eller använd tabbtangenten för att förhandsgranska följderna. Klicka eller tryck för att välja och läsa källorna. Möjliga följder är hypoteser, inte valprognoser.</p>
+<div class="row"><small id="count"></small><div><button id="save">Spara jämförelse</button> <button id="reset">Börja om</button></div></div>
+<div id="compare" hidden></div>
+<main><section id="map" aria-label="Strategival"></section><aside aria-live="polite" id="panel"></aside></main>
+<details id="sources"><summary>KÄLLOR & METOD　 /　 Visa underlaget</summary>
+<p>De fyra valen ger 16 kombinationer. Varje ruta visar en möjlig följd och en invändning. Kombinationerna tolkas med öppna villkor i sidans kod. Inga väljardata samlas in. Jämförelsen finns bara kvar tills sidan laddas om.</p>
+<h3>Fallmaterial</h3>
+<p>Den 16 november meddelade C att partiet gick vidare med S-alternativet. Den 30 november röstade 16 C-ledamöter för Kristersson, sju emot och två avstod. 61 SD-ledamöter avstod. Voteringen visar inte ensam vilka förhandlingar som ägt rum. Dunells fälla är en tolkning. Verians 3,6 procent i december anger stöd i mätningen och förklarar inte varför enskilda väljare ändrat sig.</p>
+<div id="facts"></div><h3>Kurslitteratur som används i valen</h3><div id="lit"></div>
+<p>Hänvisningarna anger de avsnitt som ligger till grund för resonemanget. När endast sammanfattningen används anges det uttryckligen. Tillämpningen på C är en egen analys. Teorierna visar inte hur många som kommer att rösta på ett visst sätt.</p></details>
+<footer>Thomas Hedlund Leijon · Strategisk kommunikation · 2026 <a href="#map">Tillbaka till valen ↑</a></footer>
+<script>
+const refs=[
+['Hallahan m.fl. (2007), s. 20, ”Two Major Models of Communication”','https://doi.org/10.1080/15531180701285244','Avsnittet skiljer mellan kommunikationsmodeller och diskuterar begränsad återkoppling vid envägsöverföring.'],
+['Spencer (2016), kap. 1, ”Narrative analysis as an approach in IR”, Summary, meningen om ”causal emplotment”','https://www.cambridge.org/core/books/abs/romantic-narratives-in-international-politics/narrative-analysis-as-an-approach-in-ir/D9C0FDC2FED436507D1B42F1333AE578','Spencer skiljer mellan berättelsens miljö, aktörernas roller och de tids- och orsakssamband som knyter ihop dem.'],
+['Coombs (2007), s. 163, Abstract, mening 2–4','https://link.springer.com/article/10.1057/palgrave.crr.1550049','SCCT behandlar hur berörda parter kan reagera på en kris och organisationens svar.'],
+['Pfleger (2026, online 2025), s. 48, Abstract','https://doi.org/10.1093/anncom/wlaf025','Översikten pekar på begränsad generaliserbarhet i forskningen om strategisk kommunikation.'],
+['Centerpartiet, 16 november 2026 · Besked om S-alternativet','https://www.centerpartiet.se/nyheter/arkiv-2026/2026-11-16-centerpartiet-gar-vidare-med-s-alternativet'],
+['Sveriges riksdag, 30 november 2026 · Så röstade partierna','https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2026/nov/30/ulf-kristersson-m-godkandes-som-statsminister_cmsf4457cab-d100-459b-a560-e21975e5b7e2sv/'],
+['Dunell, 21 december 2026 · C gick rakt in i Åkessons fälla, särskilt ”Nappade på lockbetet”','https://www.aftonbladet.se/ledare/a/dJmpVw/god-helg-har-kommer-en-historiskt-svag-regering'],
+['Verian · Väljarbarometer december 2026, avsnittet om riksdagsspärren','https://www.veriangroup.com/sv/news-and-insights/v%C3%A4ljarbarometer-december-2026']];
+const data=[
+['01　Vilken fråga ska undersökas?',['Förståelse av beslutet','Be deltagarna återge det tidigare beskedet och hur omröstningen slutade.','Det blir lättare att upptäcka kunskapsluckor. En korrekt återgivning kan ändå förenas med djup besvikelse.',0,5],['Upplevelse av ansvar','Fråga vad deltagarna anser att C hade kunnat göra annorlunda.','Svaren kan visa var förtroendet brister. De visar inte vilka förhandlingsalternativ som faktiskt fanns.',2,4]],
+['02　Hur presenteras händelserna?',['Börja med protokollet','Läs omröstningen och skriv en egen tolkning före ledartexten.','Det går att skilja deltagarnas första förklaring från reaktionen på Dunells text. Även valet av protokoll styr uppmärksamheten.',1,5],['Börja med Dunells ledare','Läs om fällan och granska sedan protokollet.','Metaforen gör aktörernas roller synliga men kan styra hur nästa källa läses. Svaren gäller då reaktionen på en berättelse.',1,6]],
+['03　Vilken kanal används?',['Textad film med källor','Visa samma korta genomgång för alla och länka till underlagen.','Alla kan granska samma material i egen takt. Utan följdfrågor kan ett missförstånd förbli osynligt.',0,5],['Öppet frågemöte','Låt deltagare ställa följdfrågor och publicera även obesvarade frågor.','Motsägelser kan upptäckas direkt. De som tar ordet kan ha andra erfarenheter än tysta deltagare.',0,4]],
+['04　Vad följs upp?',['Direkt efteråt','Samla in svar direkt efter filmen eller mötet.','Ger snabb återkoppling men säger lite om vad som finns kvar 2030.',3,7],['Samma personer över tid','Mät före, efter 90 dagar och årligen till juni 2030.','Förändring blir synlig. Bortfall och andra politiska händelser gör det svårt att isolera kommunikationens effekt.',3,7]]];
+const el=id=>document.getElementById(id),link=i=>'<a class="ref" target="_blank" rel="noopener noreferrer" href="'+refs[i][1]+'">'+refs[i][0]+' ↗</a>';
+el('facts').innerHTML=[4,5,6,7].map(link).join('');el('lit').innerHTML=[0,1,2,3].map(link).join('');
+let state=[0,0,0,0],active=0,saved=null;
+function outcome([a,b,c,d]){
+return [a?'Följ upp förtroende på en skala 1–10 och be om en motivering.':'Rätta två sakfrågor mot beskedet och protokollet.',
+b?(a?'Frågan om ansvar kan färgas av fällmetaforen. Be om en alternativ förklaring.':'Skilj mellan vad deltagarna minns från ledaren och vad de läst i protokollet.'):(a?'Be om ett eget omdöme innan ledaren visas.':'Jämför deltagarnas återgivning före och efter ledaren.'),
+c?(d?'Följ även personer som inte tog ordet.':'Samla även in anonyma svar från tysta deltagare.'):(d?'Kontrollera vid återbesöket om källorna har lästs.':'Lägg till ett öppet svar om vad filmen lämnade oklart.'),
+d?'Redovisa bortfall vid varje mätning.':'Slutsatsen gäller bara den omedelbara reaktionen.'].join(' ')}
+function view(i=active,j=state[i],preview=false){
+let s=state.slice();s[i]=j;let [title,act,risk,k,l]=data[i][1+j];
+let body='<h3>Möjlig följd och risk</h3><p>'+risk+'</p><h3>Teoristöd</h3><p>'+refs[k][2]+'</p>'+link(k)+link(l);
+el('panel').innerHTML='<small>'+(preview?'FÖRHANDSVISNING':'VALT STEG')+'　/　0'+(i+1)+'</small><h2>'+title+'</h2><p>'+act+'</p>'+body+'<div class="note"><small>MIN ANALYS AV KOMBINATIONEN</small><p>'+outcome(s)+'</p></div>';
+}
+function render(){
+el('count').textContent='SCENARIO '+(parseInt(state.join(''),2)+1)+' AV 16';
+document.querySelectorAll('.choices button').forEach((b,n)=>b.setAttribute('aria-pressed',state[n>>1]===n%2));
+document.querySelectorAll('.inline').forEach((p,i)=>{let [t,a,r,k,l]=data[i][state[i]+1];p.innerHTML=i===active?a+' <b>Möjlig följd:</b> '+r+link(k):''});
+view();let box=el('compare');box.hidden=!saved;if(saved)box.innerHTML=[saved,state].map((s,i)=>'<h3>'+(i?'Nuvarande val':'Sparade val')+'</h3><p>'+s.map((v,n)=>data[n][v+1][0]).join(' → ')+'</p><p>'+outcome(s)+'</p>').join('')}
+data.forEach(([q,...options],i)=>{let a=document.createElement('article');a.innerHTML='<h3>'+q+'</h3><div class="choices"></div><div class="inline"></div>';el('map').append(a);options.forEach(([t],j)=>{let b=document.createElement('button');b.textContent=t;b.onmouseenter=b.onfocus=()=>view(i,j,true);b.onmouseleave=b.onblur=()=>view();b.onkeydown=e=>{if(e.key==="Escape")view()};b.onclick=()=>{active=i;state[i]=j;render()};a.querySelector('.choices').append(b)})});
+el('save').onclick=()=>{saved=state.slice();render()};el('reset').onclick=()=>{saved=null;active=0;state.fill(0);render()};document.querySelector('header a').onclick=()=>el('sources').open=true;render()
+</script></html>
